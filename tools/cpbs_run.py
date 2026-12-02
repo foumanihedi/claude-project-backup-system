@@ -84,9 +84,12 @@ try:
         log("FAILED", ["engine error: " + (r.stderr.strip().splitlines() or ["?"])[-1]]); print(r.stderr); finish(1)
     res = json.load(open(os.path.join(out, "result.json"), encoding="utf-8"))
     print(json.dumps({k: res[k] for k in ("decision", "reason", "flags") if k in res}, ensure_ascii=False, indent=1))
-    if A.dry_run: finish(0)
+    if A.dry_run:
+        print(f"DRY RUN: would {'create a new backup' if res['decision'] == 'CREATE' else 'skip (nothing changed)'}; nothing was written.")
+        finish(0)
     if res["decision"] == "SKIP":
         log("SKIPPED", [f"Reason: {res['reason']}", f"Flags: {'; '.join(res['flags']) or 'none'}", f"Fingerprint: {res['fingerprint']}"])
+        print("SKIPPED: nothing has changed since the last backup, so no new backup was needed.")
         finish(0)
     # 4. safe commit
     T = res["target_slot"]; slot = os.path.join(root, T); stg = os.path.join(root, ".staging")
@@ -117,6 +120,6 @@ try:
                     f"Flags: {'; '.join(res['flags']) or 'none'}", f"Fingerprint: {res['fingerprint']}",
                     f"Verified: staging and {T} copies passed cpbs_verify.py",
                     f"Slots after run: latest={newl['latest_slot']} ({newl['latest_created_at']}), previous={newl['previous_slot']} ({newl['previous_created_at']})"])
-    print(f"CREATED {T}"); finish(0)
+    print(f"CREATED {T}: a new backup was made and verified."); finish(0)
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
