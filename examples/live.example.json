@@ -1,0 +1,13 @@
+{
+  "name": "My Research Project",
+  "description": "One or two sentences describing the project.",
+  "instructions": "The project's custom instructions, copied exactly.",
+  "sync_sources": [],
+  "docs": [
+    {"path": "notes/decisions.md", "created_at": "2026-01-01T10:00:00Z"}
+  ],
+  "files": [
+    {"path": "paper-1.pdf", "file_kind": "document", "created_at": "2026-01-01T09:00:00Z"}
+  ],
+  "knowledge_size": 12345
+}

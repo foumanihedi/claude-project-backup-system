@@ -1,0 +1,16 @@
+# Never commit backups, exports or personal data
+*.zip
+backup-log.md
+LATEST.json
+MANIFEST.json
+.lock
+.staging/
+slot-1/
+slot-2/
+inbox/
+Claude-Backups/
+config.json
+live.json
+__pycache__/
+*.pyc
+.DS_Store

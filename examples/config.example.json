@@ -1,0 +1,12 @@
+{
+  "project_name": "My Research Project",
+  "backup_root": "~/Claude-Backups/My-Research-Project",
+  "inbox": "~/Claude-Backups/inbox",
+  "attachments_dir": "~/Claude-Backups/inbox/attachments",
+  "memory_dir": "~/Claude-Backups/inbox/memory",
+  "project_files_dir": null,
+  "live_json": null,
+  "only_conversations_file": null,
+  "lock_stale_hours": 3,
+  "inbox_name": "the Claude-Backups/inbox folder"
+}
