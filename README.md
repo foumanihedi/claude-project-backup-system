@@ -111,4 +111,4 @@ Details: [SAFETY_AND_LIMITATIONS.md](SAFETY_AND_LIMITATIONS.md).
 
 ## License
 
-No license has been chosen yet. Until one is added, the default copyright rules apply.
+[MIT](LICENSE): free to use, copy, modify and share, with no warranty.
