@@ -4,7 +4,7 @@ Keep a safe, verifiable, local copy of your work with Claude: **every conversati
 
 It is built from a real setup that was put together and debugged with Claude for one research project. Everything in this repository is generic: no real conversations or personal data are included.
 
-> 👋 **New here and not technical?** Start with **[GETTING_STARTED.md](GETTING_STARTED.md)**, a plain-language, step-by-step guide.
+> 👋 **New here and not technical?** Start with **[GETTING_STARTED.md](GETTING_STARTED.md)**, a plain-language, step-by-step guide (also in [Farsi / فارسی](GETTING_STARTED-farsi.md)).
 
 > **Status:** the tools pass an automated end-to-end test suite on synthetic data (22/22 tests, Python 3.13, Linux). The Claude-scheduled-task mode has been used for real on macOS with the Claude desktop app for one project; see [TESTING.md](TESTING.md) for exactly what was and wasn't tested.
 
@@ -82,6 +82,7 @@ For Advanced and Complete, see [INSTALLATION.md](INSTALLATION.md). For the Compl
 | File | For |
 |---|---|
 | [GETTING_STARTED.md](GETTING_STARTED.md) | **Plain-language guide for non-technical users: start here** |
+| [GETTING_STARTED-farsi.md](GETTING_STARTED-farsi.md) | The same guide in Farsi (فارسی) |
 | [INSTALLATION.md](INSTALLATION.md) | Setting up Basic, Advanced or Complete |
 | [CONFIGURATION.md](CONFIGURATION.md) | Every option, the folder layout, choosing which chats to keep |
 | [BACKUP_AND_RESTORE.md](BACKUP_AND_RESTORE.md) | What is inside a backup, how runs work, how to restore |

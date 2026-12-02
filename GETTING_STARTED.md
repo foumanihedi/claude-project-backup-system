@@ -1,5 +1,7 @@
 # Getting started: a plain-language guide
 
+[فارسی (Persian version)](GETTING_STARTED-farsi.md)
+
 This guide is for people who **don't** write code. No technical knowledge is needed; you'll copy and paste a few things, and we'll tell you exactly what to expect at each step.
 
 ---
